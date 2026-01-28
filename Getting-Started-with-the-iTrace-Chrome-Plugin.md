@@ -34,5 +34,7 @@ With the iTrace Core open, the iTrace Chrome Plugin can be connected by clicking
 ## Starting and Stopping a Tracking Session
 To start a tracking session, ensure that the iTrace Chrome Plugin is connected and then click the `Start Tracking` button on the iTrace Core application. When the session is complete, click `Stop Tracking` on the iTrace Core application. If you intend to start another tracking session, it is **necessary** to open a new tab in Chrome before beginning a new session in iTrace Core. A new session can be started by clicking `Start Tracking` again on iTrace Core.
 
-## Disconnect from iTrace Core
-When you are **completely** finished with data collection from your subject, stop the tracker using the iTrace Core application and then click 'Write XML Data' on the iTrace Chrome plugin. 
+## Downloading Chrome Data
+When you are **completely** finished with data collection from your subject, confirm that the tracker has been stopped using the iTrace Core application, and then click 'Write XML Data' on the iTrace Chrome plugin. This will write the XML data to your downloads folder.
+
+**NOTE: Two peculiarities should be noted about the downloading of iTrace Chrome data: First, if no elements were detected over the course of a session, instead of downloading an empty file, iTrace Chrome will instead opt to not download. Second, when the plugin interface is opened, if the extension finds data that was not written in a previous session, it will automatically download that data.**
