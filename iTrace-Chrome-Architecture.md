@@ -17,7 +17,7 @@ All code related to the service worker is inside the file `background.js`. This 
 
 - Initializes the extension to prepare for data collection. Previous session data that was not written is downloaded during this process. Variables are set to allow persistence of the service worker.
 - Handles the logic necessary to start a session in the extension by connecting to iTrace Core and setting browser variables necessary for accurate data collection.
-- Receives data from iTrace Core and, after assuring that the data has been properly translated to the current Chrome tab's width and height, sends the data to the content scripts to receive element data.
+- Receives eye tracking coordinate data from iTrace Core and, after assuring that the data has been properly translated to the current Chrome tab's width and height, sends the data to the content scripts to receive element data.
 - Stores element data after receiving it from a given content script, and handles the downloading of said data after formatting it into the session data structure.
 
 ## The Content Scripts
