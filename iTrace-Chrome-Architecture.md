@@ -27,3 +27,8 @@ The content scripts are a collection of files responsible for identifying which 
 If an element is found to be an area of interest, the content script will return that element's title, as well as other any other descriptors that may be of interest to whoever is gathering data.
 
 Each content script is page-specific, as the content script must have specific definitions for what it should look for inside an element to determine whether or not it is an area of interest. Each content script inside the extension files ends with the word `Coordinate`, such as `getBZCoordinate.js` for BugZilla, or `getGithubIssueListCoordinate.js` for GitHub issue lists.
+
+<img width="882" height="2584" alt="iTraceChromeArch5 drawio" src="https://github.com/user-attachments/assets/09bc093e-9cae-4670-9ce2-635b6d2e5bfd" />
+
+**An Architecture overview of iTrace-Chrome**
+
