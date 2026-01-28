@@ -32,5 +32,5 @@ Each content script is page-specific, as the content script must have specific d
 
 Below is a figure that simulates the overall workflow of the iTrace Chrome extension.
 
-<img width="882" height="2584" alt="iTraceChromeArch5 drawio" src="https://github.com/user-attachments/assets/09bc093e-9cae-4670-9ce2-635b6d2e5bfd" />
+<img width="441" height="1292" alt="iTraceChromeArch5 drawio" src="https://github.com/user-attachments/assets/09bc093e-9cae-4670-9ce2-635b6d2e5bfd" />
 
