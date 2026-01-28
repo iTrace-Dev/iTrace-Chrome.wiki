@@ -41,9 +41,9 @@ When you are **completely** finished with data collection from your subject, con
 
 ## Covered Websites
 
-In this section we will describe the websites where the version of iTrace Chrome that is downloadable from the iTrace website can be used. Note that iTrace Chrome can be extended to use any Chrome webpage, and the steps to do so are detailed in the section "Extending iTrace Chrome".
+The list below describes websites where the current version of iTrace Chrome at the time of writing can be used. Note that iTrace Chrome can be extended to use any Chrome webpage, and the steps to do so are detailed in the section "Extending iTrace Chrome".
 
-As of the writing of this documentation, the following webpages can be used for iTrace Chrome (hyperlinks lead to examples of each webpage):
+As of the writing of this documentation, the following types of webpages can be used for iTrace Chrome (hyperlinks lead to examples of each webpage):
 
 1. [Google Search Pages](https://www.google.com/search?client=opera-gx&q=Hello%2C+World!&sourceid=opera&ie=UTF-8&oe=UTF-8)
 2. [GitHub Issue List Page](https://github.com/iTrace-Dev/iTrace-Core/issues)
