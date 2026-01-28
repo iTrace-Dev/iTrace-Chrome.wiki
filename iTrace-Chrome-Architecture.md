@@ -24,6 +24,6 @@ All code related to the service worker is inside the file `background.js`. This 
 
 The content scripts are a collection of files responsible for identifying which element the user is currently looking at on a given webpage based off of an input of `(x, y)` screen coordinates and whether that element is an area of interest.
 
-If an element is found to be an area of interest, the content script will return that element, as well as other descriptors that may be of interest to whoever is gathering data.
+If an element is found to be an area of interest, the content script will return that element's title, as well as other any other descriptors that may be of interest to whoever is gathering data.
 
 Each content script is page-specific, as the content script must have specific definitions for what it should look for inside an element to determine whether or not it is an area of interest. Each content script inside the extension files ends with the word `Coordinate`, such as `getBZCoordinate.js` for BugZilla, or `getGithubIssueListCoordinate.js` for GitHub issue lists.
