@@ -9,9 +9,16 @@
 1) Disconnect from the Core
 
 ## Before You Begin
-This iTrace Eclipse plugin requires iTrace Core v0.2.0 to be [downloaded](http://www.sdml.cs.kent.edu/itrace/alpha-0_2_0/iTrace-Core-Installer_v0-2-0.exe) and installed before you use the extension.
+The iTrace Chrome plugin requires iTrace Core v0.2.0 to be [downloaded](http://www.sdml.cs.kent.edu/itrace/alpha-0_2_0/iTrace-Core-Installer_v0-2-0.exe) and installed before you use the extension.
 
-For help with installing the iTrace Eclipse plugin, please read the [[Installing the iTrace Chrome Plugin]] document for instructions.
+For help with installing the iTrace Chrome plugin, please read the [[Installing the iTrace Chrome Plugin]] document for instructions.
+
+A complete list of software required to operate the extension can be found below:
+
+1) [iTrace Core](https://www.i-trace.org/pages/downloads)
+1) [iTrace Chrome](https://www.i-trace.org/pages/downloads)
+1) [Google Chrome](https://www.google.com/chrome/)
+
 
 ## After installing the iTrace Chrome Plugin Extension
 After installing the Chrome plugin, it needs to be given access and also have the icon visible. This can be done using the following steps:
