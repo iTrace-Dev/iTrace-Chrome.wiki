@@ -38,3 +38,18 @@ To start a tracking session, ensure that the iTrace Chrome Plugin is connected a
 When you are **completely** finished with data collection from your subject, confirm that the tracker has been stopped using the iTrace Core application, and then click 'Write XML Data' on the iTrace Chrome plugin. This will write the XML data to your downloads folder.
 
 **NOTE: Two peculiarities should be noted about the downloading of iTrace Chrome data: First, if no elements were detected over the course of a session, instead of downloading an empty file, iTrace Chrome will instead opt not to commence the download. Second, on startup, when the plugin interface is opened, if the extension finds data that was not written in a previous session, it will automatically download that data.**
+
+## Covered Websites
+
+In this section we will describe the websites where the version of iTrace Chrome that is downloadable from the iTrace website can be used. Note that iTrace Chrome can be extended to use any Chrome webpage, and the steps to do so are detailed in the section "Extending iTrace Chrome".
+
+As of the writing of this documentation, the following webpages can be used for iTrace Chrome (hyperlinks lead to examples of each webpage):
+
+1. [Google Search Pages](https://www.google.com/search?client=opera-gx&q=Hello%2C+World!&sourceid=opera&ie=UTF-8&oe=UTF-8)
+2. [GitHub Issue List Page](https://github.com/iTrace-Dev/iTrace-Core/issues)
+3. GitHub Profile Page
+4. [GitHub PR List Page](https://github.com/iTrace-Dev/iTrace-Chrome/pulls)
+5. [GitHub PR Page](https://github.com/iTrace-Dev/iTrace-Chrome/pull/23)
+6. [StackOverflow Questions Page](https://stackoverflow.com/questions/11227809/why-is-processing-a-sorted-array-faster-than-processing-an-unsorted-array)
+7. [StackOverflow Search Page](https://stackoverflow.com/search?q=hello)
+8. [BugZilla](https://bugzilla-dev.allizom.org/show_bug.cgi?id=1531965)
