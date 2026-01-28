@@ -1,4 +1,4 @@
-The following section describes the code that makes up iTrace Chrome's architecture. This section and the following section are useful for those with the intention of extending iTrace Chrome, whether that be adding new webpages or features to the extension.
+The following section describes the code that makes up iTrace Chrome's architecture. This section and the following section are useful for those with the intention of extending iTrace Chrome.
 
 ## User Interface
 
