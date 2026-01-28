@@ -1,6 +1,6 @@
 The following section describes the code that makes up iTrace Chrome's architecture. This section and the following section are useful for those with the intention of extending iTrace Chrome.
 
-Below is a figure that simulates the overall workflow of the iTrace Chrome extension.
+Below is a figure that simulates the dataflow of the iTrace Chrome extension.
 
 <img width="441" height="1292" alt="iTraceChromeArch5 drawio" src="https://github.com/user-attachments/assets/09bc093e-9cae-4670-9ce2-635b6d2e5bfd" />
 
