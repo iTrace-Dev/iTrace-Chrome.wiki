@@ -1,0 +1,5 @@
+This section will review the steps necessary to extend the websites that iTrace Chrome is able to track. In order to add new websites to iTrace Chrome, there are three primary steps that need to be completed:
+
+1. Create a new content script file. This new content script should describe the areas of interest that you wish to track in the website. These descriptions should be attributes unique to the elements you want to track, typically a class, id, or tag. It is recommended that you use another content script as a foundation for your own, as content scripts should only differ inside the loop iterating over elements.
+2. Add your new content script to the `manifest.json` file's `content_scripts` section. To do so, add an item with a `matches` attribute that describes the URL of your webpage, and a `js` section that describes the path to your content script.
+3. Add your new content script to the `handleWebSocket` function inside `background.js`. Make sure to match the surrounding format; the only places your code should differ will be in the `if` statement conditionals as well as the text of the Chrome message.
