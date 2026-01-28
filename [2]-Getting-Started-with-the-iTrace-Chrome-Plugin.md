@@ -11,7 +11,7 @@
 ## Before You Begin
 The iTrace Chrome plugin requires iTrace Core v0.2.0 to be [downloaded](http://www.sdml.cs.kent.edu/itrace/alpha-0_2_0/iTrace-Core-Installer_v0-2-0.exe) and installed before you use the extension.
 
-For help with installing the iTrace Chrome plugin, please read the [[Installing the iTrace Chrome Plugin]] document for instructions.
+For help with installing the iTrace Chrome plugin, please read the [[[3] Installing the iTrace Chrome Plugin]] document for instructions.
 
 A complete list of software required to operate the extension can be found below:
 
