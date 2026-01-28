@@ -1,8 +1,6 @@
-## iTrace Chrome Architecture
-
 The following section describes the code that makes up iTrace Chrome's architecture. This section and the following section are useful for those with the intention of extending iTrace Chrome, whether that be adding new webpages or features to the extension.
 
-### User Interface
+## User Interface
 
 iTrace Chrome’s user interface consists of a single pop-up element accessible via Google Chrome’s extension manager. This pop-up serves three primary purposes: to allow the user to initiate the extension’s connection to iTrace Core, to show the current status of the extension’s connection to iTrace Core, and to provide a button for downloading session data after eye-tracking data collection is complete.
 
@@ -11,7 +9,7 @@ There are two files that make up the iTrace Chrome popup:
 - `popup.html` — describes the appearance of the popup  
 - `main.js` — describes the logic of the popup
 
-### The Service Worker
+## The Service Worker
 
 Service workers in Chrome extensions are the primary means of handling events, and iTrace Chrome uses a service worker to handle incoming data from iTrace Core and perform the backend logic necessary to create the desired output data from Chrome.
 
@@ -22,7 +20,7 @@ All code related to the service worker is inside the file `background.js`. This 
 - Receives data from iTrace Core and, after assuring that the data has been properly translated to the current Chrome tab's width and height, sends the data to the content scripts to receive element data.
 - Stores element data after receiving it from a given content script, and handles the downloading of said data after formatting it into the session data structure.
 
-### The Content Scripts
+## The Content Scripts
 
 The content scripts are a collection of files responsible for identifying which element the user is currently looking at on a given webpage based off of an input of `(x, y)` screen coordinates and whether that element is an area of interest.
 
