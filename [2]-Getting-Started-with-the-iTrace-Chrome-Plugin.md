@@ -27,12 +27,12 @@ After installing the Chrome plugin, it needs to be given access and also have th
 1) Click on the name of iTrace-Chrome Plugin
 
 ## Connecting to iTrace Core
-With the iTrace Core open, the iTrace Chrome Plugin can be connected by clicking the `Start` button found on the iTrace Chrome Plugin popup when the plugin icon is clicked. When the iTrace Chrome Plugin is successfully connected, the text below the Start button will change to `Session Started - Connected`.
+With the iTrace Core open, the iTrace Chrome Plugin can be connected by clicking the `Start` button found on the iTrace Chrome Plugin popup when the plugin icon is clicked. When the iTrace Chrome Plugin is successfully connected, the text below the Start button will change to `Connected To Core`.
 
 **NOTE: iTrace Core must be running before attempting to connect the iTrace Eclipse Plugin and iTrace Core must be using the default websocket_port setting value (7007).**
 
 ## Starting and Stopping a Tracking Session
-To start a tracking session, ensure that the iTrace Chrome Plugin is connected and then click the `Start Tracking` button on the iTrace Core application. When the session is complete, click `Stop Tracking` on the iTrace Core application. If you intend to start another tracking session, it is **necessary** to open a new tab in Chrome before beginning a new session in iTrace Core. A new session can be started by clicking `Start Tracking` again on iTrace Core.
+To start a tracking session, ensure that the iTrace Chrome Plugin is connected and then click the `Start Tracking` button on the iTrace Core application. While a session is active, the text below `Connected To Core` should state `Session Started`. When the session is complete, click `Stop Tracking` on the iTrace Core application. If you intend to start another tracking session, it is **necessary** to open a new tab in Chrome before beginning a new session in iTrace Core. A new session can be started by clicking `Start Tracking` again on iTrace Core.
 
 ## Downloading Chrome Data
 When you are **completely** finished with data collection from your subject, confirm that the tracker has been stopped using the iTrace Core application, and then click 'Write XML Data' on the iTrace Chrome plugin. This will write the XML data to your downloads folder.
